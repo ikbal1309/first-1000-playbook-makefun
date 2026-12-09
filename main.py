@@ -12,8 +12,8 @@ PLAYBOOK = (
     "buy $20 API credits from sale #1.\n"
     "\n"
     "7-day plan:\n"
-    "- Day 1 (ramp): Agent filters 80 local Google Maps targets and builds "
-    "1 reusable quote-site template.\n"
+    "- Day 1 (ramp): Agent exports 80 Maps targets to CSV and builds 1 HTML "
+    "template (click-to-call, reviews, Formspree form).\n"
     "- Days 2-5: Agent deploys 20 live previews/day; you SMS each Maps cell: "
     '"Made a quote page for [Shop]: [link] - $275 to go live." Expect 95% '
     "no/ignored (80 pitched -> 4 buyers).\n"
