@@ -14,8 +14,8 @@ PLAYBOOK = (
     "7-day plan:\n"
     "- Day 1 (ramp): Agent filters 80 local Google Maps targets and builds "
     "1 reusable quote-site template.\n"
-    "- Days 2-5: Agent builds 20 live previews/day from real services/reviews, "
-    "deploys free, and drafts texts/emails with each link. Expect 95% "
+    "- Days 2-5: Agent deploys 20 live previews/day; you SMS each Maps cell: "
+    '"Made a quote page for [Shop]: [link] - $275 to go live." Expect 95% '
     "no/ignored (80 pitched -> 4 buyers).\n"
     "- Days 4-6: Collect on approval via Zelle (instant) or Square instant "
     "payout; agent edits and links their domain (<1 hr/site).\n"
